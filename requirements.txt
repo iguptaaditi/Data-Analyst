@@ -1,0 +1,14 @@
+streamlit
+PyPDF2
+langchain
+langchain-community
+google-generativeai
+faiss-cpu
+python-dotenv
+python-docx
+pandas
+openpyxl
+pytesseract
+matplotlib
+seaborn
+Pillow
